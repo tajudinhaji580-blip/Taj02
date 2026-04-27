@@ -1,0 +1,6 @@
+month = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+m = int(input("Enter month (1-12):"))
+if 1 <= m <= 12:
+    print("Days:",month[m - 1])
+else:
+    print("Invalid month")
